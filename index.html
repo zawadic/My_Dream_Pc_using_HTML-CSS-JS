@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dream PC</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+</head>
+
+<body>
+
+<div class="setup">
+
+  <!-- MONITOR -->
+  <div class="monitor">
+    <div class="bezel">
+      <div class="screen" id="screen">SYSTEM OFF</div>
+    </div>
+    <div class="stand"></div>
+    <div class="base"></div>
+  </div>
+
+  <!-- TOWER -->
+  <div class="pc-tower">
+    <div class="top-buttons">
+      <button onclick="powerToggle()" class="btn power">
+        <i class="fa-solid fa-power-off"></i>
+      </button>
+
+      <button onclick="restartPC()" class="btn restart">
+        <i class="fa-solid fa-rotate-right"></i>
+      </button>
+    </div>
+
+    <div class="led" id="led"></div>
+  </div>
+
+</div>
+
+<!-- KEYBOARD -->
+<div class="keyboard" id="keyboard"></div>
+
+<!-- MOUSE -->
+<div class="mouse" onclick="mouseClick()">
+  <i class="fa-solid fa-computer-mouse"></i>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
